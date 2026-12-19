@@ -1,4 +1,10 @@
-# yt-guest
+<div align="center">
+
+# YT // GUEST
+
+**Anonymous YouTube viewer — без логина, без cookies**
+
+<img src="assets/preview.png" alt="YT // GUEST — главное окно" width="820">
 
 Минималистичный просмотрщик YouTube для Windows: вставляешь ссылку — видео открывается в том же окне.
 Чёрно-белый интерфейс с упорядоченным дизерингом (Bayer 8×8) в духе терминальных агентов.
