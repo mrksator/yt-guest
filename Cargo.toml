@@ -1,0 +1,13 @@
+[package]
+name = "yt-guest"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+dirs = "6"
+eframe = { version = "0.31", default-features = false, features = ["default_fonts", "glow"] }
+egui = "0.31"
+raw-window-handle = "0.6"
+rfd = { version = "0.15", default-features = false }
+serde_json = "1.0.157"
+windows-sys = { version = "0.59", features = ["Win32_Foundation", "Win32_UI_WindowsAndMessaging", "Win32_UI_Input_KeyboardAndMouse", "Win32_System_LibraryLoader", "Win32_Graphics_Gdi", "Win32_System_Threading", "Win32_System_ProcessStatus", "Win32_System_IO", "Win32_Storage_FileSystem", "Win32_Security", "Win32_System_Registry"] }

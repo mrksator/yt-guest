@@ -1,0 +1,4 @@
+# Static C runtime for release builds so yt-guest.exe does not depend on
+# VCRUNTIME140.dll / VC++ Redistributable on friends' PCs (portable build).
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]
